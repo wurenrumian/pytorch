@@ -1,0 +1,11 @@
+# 虚拟环境（433M）
+venv/
+
+# 数据集（MNIST，运行 05_mnist.py 会自动下载）
+examples/data/
+
+# 训练产物
+*.pth
+
+# 安装日志
+install.log
